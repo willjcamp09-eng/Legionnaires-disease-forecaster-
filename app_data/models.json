@@ -1,0 +1,483 @@
+{
+  "models": {
+    "persistence": {
+      "label": "Persistence",
+      "horizons": {
+        "1": {
+          "experiment": null,
+          "params": {},
+          "val_MAE": 8.916666666666666,
+          "test_MAE": 10.833333333333334,
+          "test_WAPE": 0.5579399141630901,
+          "static_test_MAE": 10.833333333333334,
+          "static_test_WAPE": 0.5579399141630901,
+          "static_test_n": 12
+        },
+        "3": {
+          "experiment": null,
+          "params": {},
+          "val_MAE": 18.25,
+          "test_MAE": 14.083333333333334,
+          "test_WAPE": 0.7253218884120172,
+          "static_test_MAE": 14.083333333333334,
+          "static_test_WAPE": 0.7253218884120172,
+          "static_test_n": 12
+        },
+        "6": {
+          "experiment": null,
+          "params": {},
+          "val_MAE": 20.08333333333333,
+          "test_MAE": 21.0,
+          "test_WAPE": 1.0815450643776825,
+          "static_test_MAE": 21.0,
+          "static_test_WAPE": 1.0815450643776825,
+          "static_test_n": 12
+        }
+      }
+    },
+    "prophet": {
+      "label": "Prophet",
+      "horizons": {
+        "1": {
+          "experiment": "counts_only",
+          "params": {
+            "growth": "linear",
+            "yearly_fourier_order": 3,
+            "seasonality_prior_scale": 3.556091958191552,
+            "seasonality_mode": "multiplicative",
+            "changepoint_prior_scale": 0.675704926631672,
+            "n_changepoints": 15,
+            "changepoint_range": 0.766710410753463
+          },
+          "val_MAE": 6.403245375284544,
+          "test_MAE": 10.435916077998998,
+          "test_WAPE": 0.5374720726866437,
+          "n_trials": 501,
+          "train_months": [
+            "2020-01",
+            "2023-12"
+          ],
+          "n_train": 48,
+          "static_test_MAE": 14.545690247033265,
+          "static_test_WAPE": 0.7491342616497819,
+          "static_test_n": 12
+        },
+        "3": {
+          "experiment": "both",
+          "params": {
+            "growth": "linear",
+            "yearly_fourier_order": 6,
+            "seasonality_prior_scale": 0.015178336531652898,
+            "seasonality_mode": "additive",
+            "changepoint_prior_scale": 0.0012224526182971734,
+            "n_changepoints": 9,
+            "changepoint_range": 0.8298238912831319,
+            "regressor_prior_scale": 0.08011760450201603,
+            "regressor_mode": "additive"
+          },
+          "val_MAE": 5.823272976922855,
+          "test_MAE": 10.755911547387456,
+          "test_WAPE": 0.553952526045706,
+          "n_trials": 503,
+          "train_months": [
+            "2020-01",
+            "2023-12"
+          ],
+          "n_train": 48,
+          "static_test_MAE": 11.611382317201121,
+          "static_test_WAPE": 0.5980111064652939,
+          "static_test_n": 12
+        },
+        "6": {
+          "experiment": "both",
+          "params": {
+            "growth": "flat",
+            "yearly_fourier_order": 1,
+            "seasonality_prior_scale": 77.82655487635404,
+            "seasonality_mode": "additive",
+            "regressor_prior_scale": 0.09576851808334369,
+            "regressor_mode": "multiplicative"
+          },
+          "val_MAE": 5.807434279644649,
+          "test_MAE": 9.265370962569856,
+          "test_WAPE": 0.4771864873426535,
+          "n_trials": 503,
+          "train_months": [
+            "2020-03",
+            "2023-12"
+          ],
+          "n_train": 46,
+          "static_test_MAE": 10.42411359709031,
+          "static_test_WAPE": 0.536864219592634,
+          "static_test_n": 12
+        }
+      }
+    },
+    "random_forest": {
+      "label": "Random forest",
+      "horizons": {
+        "1": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 50,
+            "max_depth": null,
+            "min_samples_split": 2,
+            "min_samples_leaf": 15,
+            "max_features": 0.9248415361333132,
+            "criterion": "absolute_error",
+            "bootstrap": false
+          },
+          "val_MAE": 6.221666666666667,
+          "test_MAE": 9.605,
+          "test_WAPE": 0.4946781115879828,
+          "n_trials": 500,
+          "train_months": [
+            "2020-01",
+            "2023-12"
+          ],
+          "n_train": 48,
+          "static_test_MAE": 8.908333333333331,
+          "static_test_WAPE": 0.4587982832618025,
+          "static_test_n": 12
+        },
+        "3": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 750,
+            "max_depth": 10,
+            "min_samples_split": 4,
+            "min_samples_leaf": 8,
+            "max_features": 0.5008859860709132,
+            "criterion": "absolute_error",
+            "bootstrap": false
+          },
+          "val_MAE": 8.285722222222223,
+          "test_MAE": 8.349944444444445,
+          "test_WAPE": 0.4300400572246066,
+          "n_trials": 501,
+          "train_months": [
+            "2020-01",
+            "2023-12"
+          ],
+          "n_train": 48,
+          "static_test_MAE": 8.057833333333333,
+          "static_test_WAPE": 0.4149957081545064,
+          "static_test_n": 12
+        },
+        "6": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 500,
+            "max_depth": null,
+            "min_samples_split": 5,
+            "min_samples_leaf": 10,
+            "max_features": 0.964965599483777,
+            "criterion": "absolute_error",
+            "bootstrap": false
+          },
+          "val_MAE": 5.196416666666667,
+          "test_MAE": 7.8675,
+          "test_WAPE": 0.4051931330472103,
+          "n_trials": 501,
+          "train_months": [
+            "2020-03",
+            "2023-12"
+          ],
+          "n_train": 46,
+          "static_test_MAE": 7.995833333333334,
+          "static_test_WAPE": 0.4118025751072962,
+          "static_test_n": 12
+        }
+      }
+    },
+    "extra_trees": {
+      "label": "Extra trees",
+      "horizons": {
+        "1": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 50,
+            "max_depth": 3,
+            "min_samples_split": 20,
+            "min_samples_leaf": 3,
+            "max_features": 0.9943365119669892,
+            "criterion": "absolute_error",
+            "bootstrap": false
+          },
+          "val_MAE": 6.889166666666668,
+          "test_MAE": 7.981666666666666,
+          "test_WAPE": 0.4110729613733905,
+          "n_trials": 500,
+          "train_months": [
+            "2020-01",
+            "2023-12"
+          ],
+          "n_train": 48,
+          "static_test_MAE": 7.898333333333333,
+          "static_test_WAPE": 0.40678111587982835,
+          "static_test_n": 12
+        },
+        "3": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 850,
+            "max_depth": null,
+            "min_samples_split": 12,
+            "min_samples_leaf": 4,
+            "max_features": 0.9879390496508761,
+            "criterion": "absolute_error",
+            "bootstrap": false
+          },
+          "val_MAE": 8.50705882352941,
+          "test_MAE": 7.897156862745096,
+          "test_WAPE": 0.4067205251199191,
+          "n_trials": 502,
+          "train_months": [
+            "2020-01",
+            "2023-12"
+          ],
+          "n_train": 48,
+          "static_test_MAE": 7.785147058823529,
+          "static_test_WAPE": 0.40095177985357233,
+          "static_test_n": 12
+        },
+        "6": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 50,
+            "max_depth": 28,
+            "min_samples_split": 15,
+            "min_samples_leaf": 2,
+            "max_features": 0.8229874374079569,
+            "criterion": "absolute_error",
+            "bootstrap": false
+          },
+          "val_MAE": 6.710833333333333,
+          "test_MAE": 7.200833333333333,
+          "test_WAPE": 0.3708583690987124,
+          "n_trials": 501,
+          "train_months": [
+            "2020-03",
+            "2023-12"
+          ],
+          "n_train": 46,
+          "static_test_MAE": 6.975833333333333,
+          "static_test_WAPE": 0.3592703862660944,
+          "static_test_n": 12
+        }
+      }
+    },
+    "xgboost": {
+      "label": "XGBoost",
+      "horizons": {
+        "1": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 1350,
+            "learning_rate": 0.4646027308544122,
+            "max_depth": 8,
+            "min_child_weight": 15.059072898228795,
+            "subsample": 0.31681104220803935,
+            "colsample_bytree": 0.39041325110903674,
+            "gamma": 1.365453308415499e-07,
+            "reg_alpha": 1.9633074722198236e-06,
+            "reg_lambda": 0.0015012981789159188,
+            "objective": "count:poisson"
+          },
+          "val_MAE": 6.339169104894002,
+          "test_MAE": 10.769827206929524,
+          "test_WAPE": 0.5546692123740528,
+          "n_trials": 253,
+          "train_months": [
+            "2020-01",
+            "2023-12"
+          ],
+          "n_train": 48,
+          "static_test_MAE": 7.9076080322265625,
+          "static_test_WAPE": 0.40725878277561695,
+          "static_test_n": 12
+        },
+        "3": {
+          "experiment": "both",
+          "params": {
+            "n_estimators": 450,
+            "learning_rate": 0.4850579138215837,
+            "max_depth": 10,
+            "min_child_weight": 5.269080016544931,
+            "subsample": 0.5101211175557209,
+            "colsample_bytree": 0.24274193870310495,
+            "gamma": 3.9763425388313176e-07,
+            "reg_alpha": 0.021016777296387,
+            "reg_lambda": 0.2163064790210087,
+            "objective": "reg:absoluteerror"
+          },
+          "val_MAE": 5.970360358556111,
+          "test_MAE": 9.39536468187968,
+          "test_WAPE": 0.4838814428435886,
+          "n_trials": 100,
+          "train_months": [
+            "2021-01",
+            "2023-12"
+          ],
+          "n_train": 36,
+          "static_test_MAE": 8.771036267280579,
+          "static_test_WAPE": 0.4517271897311886,
+          "static_test_n": 12
+        },
+        "6": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 750,
+            "learning_rate": 0.49683911083946464,
+            "max_depth": 9,
+            "min_child_weight": 7.020146746637627,
+            "subsample": 0.9794035064925781,
+            "colsample_bytree": 0.5130536079801681,
+            "gamma": 3.6598743111815896e-08,
+            "reg_alpha": 1.9963746166062608e-06,
+            "reg_lambda": 16.276700937462923,
+            "objective": "count:poisson"
+          },
+          "val_MAE": 5.783732573191325,
+          "test_MAE": 8.990196347236633,
+          "test_WAPE": 0.4630144041495261,
+          "n_trials": 100,
+          "train_months": [
+            "2020-03",
+            "2023-12"
+          ],
+          "n_train": 46,
+          "static_test_MAE": 8.95830504099528,
+          "static_test_WAPE": 0.461371933441817,
+          "static_test_n": 12
+        }
+      }
+    },
+    "lightgbm": {
+      "label": "LightGBM",
+      "horizons": {
+        "1": {
+          "experiment": "both",
+          "params": {
+            "n_estimators": 850,
+            "learning_rate": 0.42004869398094097,
+            "num_leaves": 47,
+            "max_depth": -1,
+            "min_child_samples": 5,
+            "min_child_weight": 0.00010254897036397076,
+            "subsample": 0.41688457334258056,
+            "colsample_bytree": 0.2585728702471653,
+            "reg_alpha": 6.159223830983326e-06,
+            "reg_lambda": 2.5640953542463697e-06,
+            "min_split_gain": 4.865789063366481,
+            "min_data_in_bin": 1,
+            "objective": "poisson"
+          },
+          "val_MAE": 6.509087485454578,
+          "test_MAE": 8.829372544168546,
+          "test_WAPE": 0.4547316331760624,
+          "n_trials": 500,
+          "train_months": [
+            "2021-01",
+            "2023-12"
+          ],
+          "n_train": 36,
+          "static_test_MAE": 8.774518934289642,
+          "static_test_WAPE": 0.4519065545556897,
+          "static_test_n": 12
+        },
+        "3": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 450,
+            "learning_rate": 0.12248218159705201,
+            "num_leaves": 42,
+            "max_depth": 5,
+            "min_child_samples": 10,
+            "min_child_weight": 1.1801322163927091e-05,
+            "subsample": 0.7268790676909155,
+            "colsample_bytree": 0.3724227635100772,
+            "reg_alpha": 2.7371462671166473e-08,
+            "reg_lambda": 0.007044941106990384,
+            "min_split_gain": 0.10252831404384699,
+            "min_data_in_bin": 10,
+            "objective": "regression"
+          },
+          "val_MAE": 6.374740077644474,
+          "test_MAE": 10.996331060957695,
+          "test_WAPE": 0.5663346469162762,
+          "n_trials": 500,
+          "train_months": [
+            "2020-01",
+            "2023-12"
+          ],
+          "n_train": 48,
+          "static_test_MAE": 10.121795549478572,
+          "static_test_WAPE": 0.5212941913894543,
+          "static_test_n": 12
+        },
+        "6": {
+          "experiment": "weather_only",
+          "params": {
+            "n_estimators": 1050,
+            "learning_rate": 0.4095281092097654,
+            "num_leaves": 4,
+            "max_depth": -1,
+            "min_child_samples": 13,
+            "min_child_weight": 0.004389270443028449,
+            "subsample": 0.8014203173292641,
+            "colsample_bytree": 0.5626886543639319,
+            "reg_alpha": 0.03126958252332103,
+            "reg_lambda": 12.871522282309055,
+            "min_split_gain": 1.6463586174435254,
+            "min_data_in_bin": 1,
+            "objective": "poisson"
+          },
+          "val_MAE": 4.864535641979684,
+          "test_MAE": 7.640861309120248,
+          "test_WAPE": 0.393520754117781,
+          "n_trials": 500,
+          "train_months": [
+            "2020-03",
+            "2023-12"
+          ],
+          "n_train": 46,
+          "static_test_MAE": 7.586001894932987,
+          "static_test_WAPE": 0.3906953765630723,
+          "static_test_n": 12
+        }
+      }
+    }
+  },
+  "horizons": [
+    1,
+    3,
+    6
+  ],
+  "wx_vars": [
+    "PRCP_month_mm",
+    "PRCP_last14d_mm",
+    "RH_pct",
+    "AH_gm3",
+    "TMAX_C",
+    "TMIN_C",
+    "SLP_hPa"
+  ],
+  "seasonal_lag": 12,
+  "seed": 42,
+  "validation_year": 2023,
+  "train_years": [
+    2020,
+    2023
+  ],
+  "test_years": [
+    2024,
+    2024
+  ],
+  "experiments": {
+    "counts_only": "(1) counts only",
+    "weather_only": "(2) weather only",
+    "both": "(3) counts + weather"
+  },
+  "pretrained_train_end": "2023-12"
+}
